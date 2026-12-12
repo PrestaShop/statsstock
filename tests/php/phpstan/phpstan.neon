@@ -1,0 +1,8 @@
+  # Base PHPStan configuration for the module
+  # This file is included by version-specific configs
+
+parameters:
+  ignoreErrors:
+    # The selected category is stored as a custom cookie key, which Cookie handles through its magic
+    # __get() / __set() accessors: PHPStan only knows the keys declared with @property.
+    - '#Access to an undefined property Cookie::\$statsstock_id_category\.#'
